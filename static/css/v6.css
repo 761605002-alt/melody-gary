@@ -1,4 +1,4 @@
-/* Travel Journal v6 · search, quick capture, timeline, archive and data pages */
+/* Roamory V6 · search, quick capture, timeline, archive and data pages */
 .nav-inner{gap:24px}
 .nav-links{gap:22px}
 .nav-search{display:flex;align-items:center;gap:6px;height:38px;padding:0 11px;border:1px solid var(--color-border,rgba(51,71,80,.14));border-radius:999px;background:rgba(255,255,255,.68);min-width:200px}

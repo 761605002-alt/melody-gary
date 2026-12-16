@@ -1,4 +1,4 @@
-/* Travel Journal v6 · planning, live journal and trip workspace (shared by desktop + mobile) */
+/* Roamory V6 · planning, live journal and trip workspace (shared by desktop + mobile) */
 (function () {
   "use strict";
   if (!window.TJ) return;

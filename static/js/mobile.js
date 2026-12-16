@@ -1,4 +1,4 @@
-/* Travel Journal v6 · 本地数据层 + 手机版界面 */
+/* Roamory V6 · 本地数据层 + 手机版界面 */
 (function () {
   "use strict";
 
@@ -534,7 +534,7 @@
     cover.appendChild(el("span", "shared-tag" + (t.shared === false ? " private" : ""), t.shared === false ? "仅自己" : "共享"));
     var lab = el("div", "label");
     var kick = [t.country, t.city, t.start_date ? t.start_date.slice(0, 4) : ""].filter(Boolean).join(" · ");
-    lab.appendChild(el("p", "k", kick || "TRAVEL JOURNAL"));
+    lab.appendChild(el("p", "k", kick || "ROAMORY"));
     lab.appendChild(el("h3", "", t.title));
     var meta = fmtDate(t.start_date) + (t.end_date && t.end_date !== t.start_date ? " — " + t.end_date.slice(5, 7) + "." + t.end_date.slice(8, 10) : "");
     var d = days(t);
@@ -567,7 +567,7 @@
     var stage = P.tripStage(t);
     cover.appendChild(el("span", "tp-badge " + P.statusCls(stage), P.statusLabel(stage)));
     var lab = el("div", "tp-plan-cover-label");
-    lab.appendChild(el("p", "tp-eyebrow", [t.country, t.city].filter(Boolean).join(" · ") || "TRAVEL JOURNAL"));
+    lab.appendChild(el("p", "tp-eyebrow", [t.country, t.city].filter(Boolean).join(" · ") || "ROAMORY"));
     lab.appendChild(el("h3", "", t.title));
     lab.appendChild(el("p", "tp-small", fmtDate(t.start_date) + (t.end_date ? " — " + fmtDate(t.end_date) : "")));
     cover.appendChild(lab);
@@ -846,7 +846,7 @@
     } else cover.appendChild(el("div", "ph", "✳"));
     cover.appendChild(el("div", "shade"));
     var inner = el("div", "inner");
-    inner.appendChild(el("p", "k", [t.country, t.city].filter(Boolean).join(" · ") || "TRAVEL JOURNAL"));
+    inner.appendChild(el("p", "k", [t.country, t.city].filter(Boolean).join(" · ") || "ROAMORY"));
     inner.appendChild(el("h1", "", t.title));
     var meta = fmtDate(t.start_date) + (t.end_date && t.end_date !== t.start_date ? " — " + t.end_date.slice(5, 7) + "." + t.end_date.slice(8, 10) : "");
     var d = days(t);

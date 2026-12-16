@@ -1,4 +1,4 @@
-/* Travel Journal v6 · 电脑端界面 */
+/* Roamory V6 · 电脑端界面 */
 (function () {
   "use strict";
   if (!window.TJ || !TJ.isDesktop) return;
@@ -137,7 +137,7 @@
     var badge = el("span", "shared-badge" + (t.shared === false ? " private" : ""), t.shared === false ? "仅自己" : "共享");
     c.appendChild(badge);
     var label = el("div", "trip-label");
-    label.appendChild(el("p", "trip-kicker", [t.country, t.city, t.start_date ? t.start_date.slice(0, 4) : ""].filter(Boolean).join(" · ") || "TRAVEL JOURNAL"));
+    label.appendChild(el("p", "trip-kicker", [t.country, t.city, t.start_date ? t.start_date.slice(0, 4) : ""].filter(Boolean).join(" · ") || "ROAMORY"));
     label.appendChild(el("h3", "", t.title));
     var meta = H.fmtDate(t.start_date) + (t.end_date && t.end_date !== t.start_date ? " — " + t.end_date.slice(5, 7) + "." + t.end_date.slice(8, 10) : "");
     var d = H.days(t);
@@ -168,7 +168,7 @@
     var stage = P.tripStage(t);
     cover.appendChild(el("span", "tp-badge " + P.statusCls(stage), P.statusLabel(stage)));
     var lab = el("div", "tp-plan-cover-label");
-    lab.appendChild(el("p", "tp-eyebrow", [t.country, t.city].filter(Boolean).join(" · ") || "TRAVEL JOURNAL"));
+    lab.appendChild(el("p", "tp-eyebrow", [t.country, t.city].filter(Boolean).join(" · ") || "ROAMORY"));
     lab.appendChild(el("h3", "", t.title));
     lab.appendChild(el("p", "tp-small", (t.start_date || "日期待定") + (t.end_date ? " — " + t.end_date : "")));
     cover.appendChild(lab);
@@ -874,7 +874,7 @@
     root.innerHTML = "";
     var cover = pageCover({
       image: "./static/img/cover/fallback.jpg", file: trip.cover, alt: trip.title,
-      eyebrow: [trip.country, trip.city].filter(Boolean).join(" · ") || "TRAVEL JOURNAL",
+      eyebrow: [trip.country, trip.city].filter(Boolean).join(" · ") || "ROAMORY",
       title: trip.title,
       lead: (trip.start_date || "日期待补充") + (trip.end_date ? " — " + trip.end_date : "") + (H.days(trip) ? " · " + H.days(trip) + " 天" : "") + " · " + (trip.shared === false ? "仅自己" : "共享")
     });

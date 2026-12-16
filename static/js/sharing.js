@@ -1,4 +1,4 @@
-/* Travel Journal v6 · 共享包 / 完整备份（ZIP + 旧版 JSON 兼容） */
+/* Roamory V6 · 共享包 / 完整备份（ZIP + 旧版 JSON 兼容） */
 (function () {
   "use strict";
 
@@ -315,7 +315,7 @@
     }
     var json = new TextEncoder().encode(JSON.stringify(manifest));
     entries["manifest.json"] = [json, { level: 6 }];
-    var readme = new TextEncoder().encode("Travel Journal v6.0 共享包 / 备份\n\n请在 Travel Journal v6.0 的「数据管理」页面或旅行收藏中导入本文件。\n不要直接修改压缩包内的文件。\n");
+    var readme = new TextEncoder().encode("Roamory V6.0 共享包 / 备份\n\n请在 Roamory V6.0 的「数据管理」页面或旅行收藏中导入本文件。\n不要直接修改压缩包内的文件。\n");
     entries["README.txt"] = [readme, { level: 6 }];
     progress("压缩打包…", 74);
     if (hasProgress) await yieldUI();
@@ -423,7 +423,7 @@
     var actions = [{ label: "下载文件", kind: "primary", onClick: function () { downloadBlob(pkg.blob, pkg.filename); } }];
     if (navigator.canShare && navigator.canShare({ files: [file] })) {
       actions.push({ label: "发送给对象", onClick: async function () {
-          try { await navigator.share({ files: [file], title: pkg.filename, text: "Travel Journal 共享包" }); }
+          try { await navigator.share({ files: [file], title: pkg.filename, text: "Roamory 共享包" }); }
           catch (e) { if (e && e.name !== "AbortError") alert("系统分享失败，请使用「下载文件」。"); }
         } });
     }
@@ -448,7 +448,7 @@
       if (hasProgress) await yieldUI();
       var entries = fflate.unzipSync(buf);
       var manifestBytes = entries["manifest.json"];
-      if (!manifestBytes) throw new Error("压缩包里没有 manifest.json，可能不是 Travel Journal 共享包");
+      if (!manifestBytes) throw new Error("压缩包里没有 manifest.json，可能不是 Roamory 共享包");
       try { data = JSON.parse(new TextDecoder().decode(manifestBytes)); } catch (e) { throw new Error("manifest.json 无法解析"); }
       progress("读取图片和附件…", 68);
       var manifestFiles = {};
@@ -474,7 +474,7 @@
     }
     var app = String(data.app || "");
     var format = String(data.format || "");
-    if (app && app.indexOf("travel-journal") !== 0) throw new Error("这不是 Travel Journal 的备份文件");
+    if (app && app.indexOf("travel-journal") !== 0) throw new Error("这不是 Roamory 的备份文件");
     if (format && format.indexOf("travel-journal-") !== 0) throw new Error("备份格式不受支持");
     progress("完成", 100);
     return {
@@ -941,7 +941,7 @@
 
     var about = el("div", "card2");
     about.appendChild(el("h3", "", "关于"));
-    about.appendChild(el("p", "note", "Travel Journal v6.0 · 旅行计划与档案 · 纯静态网页，数据保存在 IndexedDB。没有云端数据库，也不会上传照片。请定期导出完整备份。"));
+    about.appendChild(el("p", "note", "Roamory V6.0 · 旅行计划与档案 · 纯静态网页，数据保存在 IndexedDB。没有云端数据库，也不会上传照片。请定期导出完整备份。"));
     set.appendChild(about);
     container.appendChild(set);
     refreshStatuses();

@@ -1,4 +1,4 @@
-/* Travel Journal v6 · global search, quick capture, timeline, review, archive and data management */
+/* Roamory V6 · global search, quick capture, timeline, review, archive and data management */
 (function () {
   "use strict";
   if (!window.TJ) return;
@@ -1253,7 +1253,7 @@
         written.forEach(function (l) { root.appendChild(el("h3", "", l[1])); root.appendChild(el("p", "", summary[l[0]])); });
       }
     }
-    root.appendChild(el("p", "v6-print-foot", "Travel Journal v6.0 · 本地旅行档案"));
+    root.appendChild(el("p", "v6-print-foot", "Roamory V6.0 · 本地旅行档案"));
     document.body.appendChild(root);
     document.body.classList.add("v6-print-mode");
     function cleanup() { root.remove(); document.body.classList.remove("v6-print-mode"); }
@@ -2129,7 +2129,7 @@
       } catch (e) {
         var body2 = el("div");
         body2.appendChild(el("p", "tjDialog-error", "无法通过检查：" + (e && e.message ? e.message : e)));
-        body2.appendChild(el("p", "tjDialog-note", "文件可能不是 Travel Journal 备份、被截断，或包含无法识别的内容。未修改本地数据。"));
+        body2.appendChild(el("p", "tjDialog-note", "文件可能不是 Roamory 备份、被截断，或包含无法识别的内容。未修改本地数据。"));
         TJShare.openDialog({ title: "备份完整性检查失败", body: body2, actions: [{ label: "关闭", onClick: function () { TJShare.closeDialog(); } }] });
       }
     });

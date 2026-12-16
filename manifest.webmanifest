@@ -1,6 +1,6 @@
 {
-  "name": "Travel Journal v6.0 · 旅行计划与档案",
-  "short_name": "Travel Journal",
+  "name": "Roamory V6.0 · 旅行计划与档案",
+  "short_name": "Roamory",
   "description": "从计划出发，到收藏回忆：搜索、快速记录、时间轴、行程计划与实际对照、旅行模板、提醒、年度档案与纪念册，所有数据保存在本地浏览器。",
   "start_url": "./",
   "scope": "./",

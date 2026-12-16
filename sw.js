@@ -1,5 +1,5 @@
-/* Travel Journal v6.0 · 静态 PWA 缓存（自动生成，请修改工具后重跑） */
-var CACHE = "tj-v60-fc9f6faf4a3b";
+/* Roamory V6.0 · 静态 PWA 缓存（自动生成，请修改工具后重跑） */
+var CACHE = "tj-v60-af45d09c7a87";
 var SHELL = ["./", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./manifest.webmanifest", "./README.md", "./static/css/base.css", "./static/css/desktop.css", "./static/css/mobile.css", "./static/css/planning.css", "./static/css/v6.css", "./static/img/app/icon-192.png", "./static/img/app/icon-512.png", "./static/img/app/icon-maskable-512.png", "./static/img/app/icon.ico", "./static/img/cover/fallback.jpg", "./static/img/cover/form.jpg", "./static/img/cover/hero-1.jpg", "./static/img/cover/hero-2.jpg", "./static/img/cover/hero-3.jpg", "./static/img/cover/hero-mobile.jpg", "./static/img/cover/map.jpg", "./static/img/cover/trips.jpg", "./static/js/base.js", "./static/js/desktop.js", "./static/js/mobile.js", "./static/js/planning.js", "./static/js/sharing.js", "./static/js/v6.js", "./static/vendor/fflate.min.js", "./static/vendor/leaflet/images/layers-2x.png", "./static/vendor/leaflet/images/layers.png", "./static/vendor/leaflet/images/marker-icon-2x.png", "./static/vendor/leaflet/images/marker-icon.png", "./static/vendor/leaflet/images/marker-shadow.png", "./static/vendor/leaflet/leaflet.css", "./static/vendor/leaflet/leaflet.js", "./index.html"];
 
 self.addEventListener("install", function (event) {
