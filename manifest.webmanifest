@@ -1,0 +1,32 @@
+{
+  "name": "Travel Journal v6.0 · 旅行计划与档案",
+  "short_name": "Travel Journal",
+  "description": "从计划出发，到收藏回忆：搜索、快速记录、时间轴、行程计划与实际对照、旅行模板、提醒、年度档案与纪念册，所有数据保存在本地浏览器。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F5F4EF",
+  "theme_color": "#F5F4EF",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
